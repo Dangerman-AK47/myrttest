@@ -14,7 +14,7 @@ $normalizedPath = rtrim($path ?: '/', '/') ?: '/';
 
 if ($normalizedPath === '/' || $normalizedPath === '/hello.php') {
     header('Content-Type: text/plain; charset=UTF-8');
-    echo "Hello, World!\n";
+    echo "Hello King is Here\n";
     exit;
 }
 
