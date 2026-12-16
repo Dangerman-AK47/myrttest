@@ -3,5 +3,7 @@ deployment:
   tasks:
     - export DEPLOYPATH=/home/realtime/myrttest.in/
     - /bin/mkdir -p $DEPLOYPATH
-    - /bin/cp -Rf * $DEPLOYPATH
-    - test -f ${DEPLOYPATH}index.php || /bin/cp -f hello.php ${DEPLOYPATH}index.php
+    - /bin/cp -f .htaccess $DEPLOYPATH
+    - /bin/cp -f index.php hello.php $DEPLOYPATH
+    - /bin/mkdir -p ${DEPLOYPATH}src
+    - /bin/cp -Rf src/* ${DEPLOYPATH}src/

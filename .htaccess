@@ -1,0 +1,4 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^api/v1/sensors/register/?$ index.php [L,QSA]
+</IfModule>
